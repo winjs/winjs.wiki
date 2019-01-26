@@ -1,3 +1,9 @@
+# v4.4.5
+
+## Bug Fixes
+### ItemContainer
+* Fixed an issue causing us to get stuck in the pointer-down state.
+
 # v4.4.4
 
 ## Bug Fixes
